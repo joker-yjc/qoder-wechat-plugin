@@ -1,8 +1,13 @@
 # qoder-wechat（Qoder 插件）
 
-> **推荐直接使用 [`@jcyao/qoder-wechat-bridge`](https://www.npmjs.com/package/@jcyao/qoder-wechat-bridge) 0.7.0 及以上版本。**
-> 本插件的查看状态、诊断、扫码登录和一键安装引导等能力，已全部并入桥接包 0.7.0。
-> 新用户按桥接包文档安装即可，不需要先装本插件；本仓库保留插件入口，供已安装插件的用户继续使用。
+> **新用户请直接使用 [`@jcyao/qoder-wechat-bridge`](https://www.npmjs.com/package/@jcyao/qoder-wechat-bridge) 0.7.0 及以上版本。**
+> 从 0.7.0 起，桥接包已自带 Qoder 插件和 Skill，`/qoder-wechat:setup`、`/qoder-wechat:status`、`/qoder-wechat:doctor` 都可直接使用；本仓库不再作为新用户安装入口，只保留给已安装的旧版 `qoder-wechat` 插件用户。
+>
+> ```bash
+> npm i -g @jcyao/qoder-wechat-bridge
+> ```
+>
+> 插件 zip 和完整安装说明见 [桥接包 Releases](https://github.com/joker-yjc/qoder-wechat-bridge/releases) / [源码仓库](https://github.com/joker-yjc/qoder-wechat-bridge)。若两套插件都安装，同名命令可能冲突，建议卸载旧插件后再使用桥接包自带插件。
 
 这是 Qoder 插件薄壳：在 Qoder 里查看、诊断、启动本机的「微信 ↔ Qoder」桥接服务。
 

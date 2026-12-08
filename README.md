@@ -1,6 +1,10 @@
 # qoder-wechat（Qoder 插件）
 
-Qoder 插件薄壳：在 Qoder 里查看、诊断、启动本机的「微信 ↔ Qoder」桥接服务。
+> **推荐直接使用 [`@jcyao/qoder-wechat-bridge`](https://www.npmjs.com/package/@jcyao/qoder-wechat-bridge) 0.7.0 及以上版本。**
+> 本插件的查看状态、诊断、扫码登录和一键安装引导等能力，已全部并入桥接包 0.7.0。
+> 新用户按桥接包文档安装即可，不需要先装本插件；本仓库保留插件入口，供已安装插件的用户继续使用。
+
+这是 Qoder 插件薄壳：在 Qoder 里查看、诊断、启动本机的「微信 ↔ Qoder」桥接服务。
 
 **它不实现微信通道。** 真正的收发、会话映射、额度控制都在独立进程
 [`@jcyao/qoder-wechat-bridge`](https://www.npmjs.com/package/@jcyao/qoder-wechat-bridge)
